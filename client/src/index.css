@@ -1,0 +1,54 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; transition: background 0.2s, color 0.2s; }
+body { margin: 0; background: #f1f5f9; color: #1e293b; }
+body.dark { background: #0f172a; color: #f1f5f9; }
+
+.navbar { background: #1e293b; color: white; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+.container { max-width: 960px; margin: 28px auto; padding: 26px; background: white; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
+body.dark .container { background: #1e293b; box-shadow: 0 4px 16px rgba(0,0,0,0.4); }
+
+/* 3 Stats Boxes ek sequence mein */
+.stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+.stat-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 16px; border-radius: 10px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+body.dark .stat-box { background: #0f172a; border-color: #334155; }
+.stat-num { font-size: 24px; font-weight: 700; color: #2563eb; margin-bottom: 4px; }
+.stat-label { font-size: 13.5px; font-weight: 600; color: #64748b; }
+body.dark .stat-label { color: #94a3b8; }
+
+.auth-box { max-width: 400px; margin: 60px auto; }
+input, select { width: 100%; padding: 10px 12px; margin: 0; border: 1px solid #cbd5e1; border-radius: 7px; background: white; color: #1e293b; font-size: 14px; }
+body.dark input, body.dark select { background: #334155; border-color: #475569; color: #f8fafc; }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 22px; }
+
+button, .action-btn { padding: 8px 12px; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 12.5px; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+.btn-primary { background: #2563eb; color: white; }
+.btn-primary:hover { background: #1d4ed8; }
+.btn-danger { background: #ef4444; color: white; }
+.btn-fav { background: #f59e0b; color: white; }
+.btn-success { background: #10b981; color: white; }
+.btn-whatsapp { background: #25D366; color: white; }
+.btn-whatsapp:hover { background: #1ebe5d; }
+.btn-call { background: #0284c7; color: white; }
+.btn-email { background: #6366f1; color: white; }
+.btn-share { background: #0d9488; color: white; }
+.btn-outline { background: #e2e8f0; color: #1e293b; }
+body.dark .btn-outline { background: #334155; color: #f1f5f9; }
+.btn-active { background: #2563eb !important; color: white !important; }
+
+.filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; align-items: center; justify-content: space-between; padding-top: 14px; border-top: 1px solid #e2e8f0; }
+body.dark .filter-bar { border-color: #334155; }
+
+.search-input { margin: 8px 0 18px 0; padding: 11px 14px; }
+
+/* Contact Cards Grid */
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { border: 1px solid #e2e8f0; padding: 16px; border-radius: 10px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
+body.dark .card { background: #0f172a; border-color: #334155; }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.badge { background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.card-info p { margin: 5px 0; font-size: 14px; }
+
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0; }
+body.dark .card-actions { border-color: #334155; }
+
+@media (max-width: 680px) { .grid, .stats-row, .form-grid { grid-template-columns: 1fr; } }
